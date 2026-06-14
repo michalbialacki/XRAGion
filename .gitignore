@@ -1,0 +1,128 @@
+# ============================================================
+# Kotlin Multiplatform / Android / iOS
+# ============================================================
+*.iml
+.kotlin/
+.gradle/
+**/build/
+!src/**/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Xcode / iOS
+xcuserdata/
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcodeproj/project.xcworkspace/
+!*.xcworkspace/contents.xcworkspacedata
+**/xcshareddata/WorkspaceSettings.xcsettings
+*.xcuserstate
+*.xccheckout
+DerivedData/
+
+# ============================================================
+# IDEs
+# ============================================================
+.idea/
+*.iws
+.DS_Store
+Thumbs.db
+node_modules/
+
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.whl
+MANIFEST
+
+# ============================================================
+# uv (Python package manager)
+# ============================================================
+.venv/
+.uv/
+uv.lock
+
+# ============================================================
+# Testing / coverage
+# ============================================================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+.hypothesis/
+.mypy_cache/
+.ruff_cache/
+
+# ============================================================
+# Terraform
+# ============================================================
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+crash.log
+crash.*.log
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.lock.hcl
+terraform.plan
+*.tfplan
+
+# ============================================================
+# AWS
+# ============================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+credentials
+aws-exports.js
+samconfig.toml
+.aws-sam/
+cdk.out/
+cdk.context.json
+
+# ============================================================
+# Secrets / keys (catch-all)
+# ============================================================
+*.key
+*.secret
+*secret*
+*secrets*
+!*secrets*.example
+*credentials*
+!*credentials*.example
+
+
+#myUpdates
+/MiBi
+/STEPS/HANDOFF.md
+/STEPS/PhasePlan.md
