@@ -1,6 +1,6 @@
 # XRAGion
 
-**Multitenant GenAI Gateway z suwerennością danych i cross-region RAG**
+**Multitenant GenAI Gateway z suwerennością danych – cross-account, cross-region RAG**
 
 > Wersja angielska: [README\_EN.md](./README_EN.md)
 
@@ -50,11 +50,30 @@ weryfikacja przy produkcyjnym obciążeniu wymagałaby rzeczywistego wdrożenia.
 
 ---
 
+## Wymagania wstępne – infrastruktura AWS
+
+Projekt wymaga **dwóch osobnych kont AWS** zarządzanych przez **AWS Organizations**:
+
+| Konto | Rola | Region | Account ID |
+|-------|------|--------|------------|
+| EU account | Dane, anonimizacja, embeddingi, FAISS index | `eu-central-1` | `<EU_ACCOUNT_ID>` |
+| US account | Inferencja RAG, Bedrock Claude | `us-east-1` | *(member account w Organizations)* |
+
+**Dlaczego dwa konta, nie dwa regiony w jednym koncie:**
+Izolacja na poziomie konta to twarda granica bezpieczeństwa – osobny blast radius, osobne IAM, osobne SCPs. Cross-region w jednym koncie tej granicy nie daje: kompromitacja credentials jednego regionu oznacza dostęp do obu. Audytorzy GDPR i SOC2 traktują izolację na poziomie konta i regionu jako fundamentalnie różne.
+
+**Setup AWS Organizations (jednorazowy):**
+1. Aktywuj Organizations na koncie EU (management account)
+2. Utwórz member account: `aws organizations create-account --email twoj+aws-us@gmail.com --account-name xragion-us`
+3. Terraform przejmuje zarządzanie zasobami w obu kontach przez named profiles w `~/.aws/config`
+
+---
+
 ## Architektura
 
 ```mermaid
 flowchart LR
-    subgraph EU["Region EU · eu-central-1"]
+    subgraph EU["Konto AWS EU · eu-central-1"]
         direction TB
         S3_IN["S3\nDane wejściowe"]
         LAMBDA["Lambda\nAnonimizacja\nSanityzacja"]
@@ -66,7 +85,7 @@ flowchart LR
         ARROW[" "]
     end
 
-    subgraph US["Region US · us-east-1"]
+    subgraph US["Konto AWS US · us-east-1"]
         direction TB
         BEDROCK_US["Bedrock\nRAG + Inferencja\nClaude"]
     end
@@ -127,7 +146,7 @@ Ten projekt jest **PoC** – eksploruje wzorzec architektoniczny, nie jest gotow
 
 Konkretne granice, których jestem świadomy:
 
-- **Skalowalność pod obciążeniem** – architektura multi-region jest zaprojektowana pod DR i masowy ruch, ale weryfikacja wymaga rzeczywistego wdrożenia wieloregionalnego z setkami concurrentnych użytkowników. Tego nie symuluję.
+- **Skalowalność pod obciążeniem** – architektura multi-account / multi-region jest zaprojektowana pod DR i masowy ruch, ale weryfikacja wymaga rzeczywistego wdrożenia wieloregionalnego z setkami concurrentnych użytkowników. Tego nie symuluję.
 - **Disaster recovery** – scenariusz awarii regionu pokryty jest w projekcie na poziomie designu i testów jednostkowych. Rzeczywisty RTO/RPO pozna się dopiero przy pierwszej awarii produkcyjnej.
 - **Koszt rzeczywisty** – szacunki oparte o cenniki AWS. Faktyczne koszty przy produkcyjnym ruchu zależą od kształtu requestów, rozmiaru indeksów i cold startów Lambda.
 - **Security review** – projekt nie przechodził enterprise security review ani pen-testów. KMS CMK i IAM AssumeRole są poprawnie skonfigurowane dla PoC, ale hardening produkcyjny wymagałby dodatkowej pracy.
