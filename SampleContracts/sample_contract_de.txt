@@ -1,0 +1,100 @@
+DIENSTLEISTUNGSVERTRAG
+
+Vertragsnummer: DV-2024-0042
+Datum: 15. März 2024
+
+ZWISCHEN
+
+Auftraggeber:
+Name:             Heinrich Müller
+Geburtsdatum:     12.04.1978
+Steuernummer:     DE811252342
+IBAN:             DE89370400440532013000
+BIC:              COBADEFFXXX
+Adresse:          Friedrichstraße 45, 10117 Berlin, Deutschland
+
+UND
+
+Auftragnehmer:
+Firmenname:       LexCore Partners GmbH
+Steuernummer:     DE329876541
+IBAN:             DE21500105170648489890
+BIC:              BELADEBEXXX
+Adresse:          Unter den Linden 21, 10117 Berlin, Deutschland
+Vertreten durch:  Dr. Sabine Hoffmann, Geschäftsführerin
+
+---
+
+§ 1 – VERTRAGSGEGENSTAND
+
+LexCore Partners GmbH erbringt für Heinrich Müller juristische Beratungsleistungen im Bereich
+Mergers & Acquisitions sowie Due-Diligence-Prüfungen gemäß den nachstehenden Bedingungen.
+
+Der Auftragnehmer verpflichtet sich insbesondere zu:
+1. Analyse und Bewertung von Zielunternehmen im Auftrag des Auftraggebers
+2. Erstellung von Due-Diligence-Berichten innerhalb von 14 Werktagen
+3. Bereitstellung von Risikoanalysen für geplante Akquisitionen
+
+§ 2 – VERGÜTUNG
+
+Das vereinbarte Honorar beträgt EUR 18.500,00 (achtzehtausend fünfhundert Euro) netto pro Quartal,
+zuzüglich der gesetzlichen Mehrwertsteuer in Höhe von 19%.
+
+Zahlungsziel: 30 Tage nach Rechnungsstellung.
+Bankverbindung für Überweisungen: IBAN DE89370400440532013000, BIC COBADEFFXXX (Heinrich Müller).
+
+§ 3 – VERTRAULICHKEIT UND NDA
+
+Beide Parteien verpflichten sich, alle im Rahmen dieses Vertrages ausgetauschten Informationen
+streng vertraulich zu behandeln. Dies umfasst insbesondere:
+
+- Geschäftsgeheimnisse, Kundenlisten und Finanzdaten
+- Informationen über geplante Transaktionen und Akquisitionen
+- Persönliche Daten gemäß DSGVO (Datenschutz-Grundverordnung)
+
+Die Vertraulichkeitspflicht gilt für einen Zeitraum von 5 Jahren nach Vertragsende.
+
+§ 4 – LAUFZEIT UND KÜNDIGUNG
+
+Der Vertrag beginnt am 01. April 2024 und läuft bis zum 31. März 2025.
+Eine Verlängerung ist durch schriftliche Vereinbarung beider Parteien möglich.
+
+Ordentliche Kündigung: 3 Monate zum Quartalsende.
+Außerordentliche Kündigung: bei schwerwiegenden Vertragsverletzungen mit sofortiger Wirkung.
+
+§ 5 – RISIKOHINWEISE
+
+Im Rahmen der Due-Diligence-Prüfung des Zielunternehmens „Rheinmetall Logistik AG" wurden
+folgende Risiken identifiziert:
+
+1. REGULATORISCHES RISIKO (HOCH)
+   Das Zielunternehmen ist in zwei laufende Kartellverfahren verwickelt. Potenzielle Bußgelder
+   könnten bis zu EUR 4.200.000 betragen.
+
+2. FINANZRISIKO (MITTEL)
+   Die Verbindlichkeiten des Unternehmens übersteigen die Eigenkapitalquote um 34%.
+   Liquiditätspuffer reicht für ca. 4 Monate laufenden Betriebs.
+
+3. PERSONALRISIKO (MITTEL)
+   Schlüsselpersonen (CFO, CTO) haben Kündigungsabsichten signalisiert.
+   Retention-Pakete wurden noch nicht verhandelt.
+
+§ 6 – DATENSCHUTZ (DSGVO)
+
+Die Verarbeitung personenbezogener Daten von Heinrich Müller (geb. 12.04.1978, Steuernummer
+DE811252342) erfolgt ausschließlich auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung).
+Die Daten werden nicht an Dritte außerhalb der Europäischen Union weitergegeben.
+
+§ 7 – ANWENDBARES RECHT UND GERICHTSSTAND
+
+Es gilt deutsches Recht. Ausschließlicher Gerichtsstand ist Berlin.
+
+---
+
+UNTERSCHRIFTEN
+
+Auftraggeber:                          Auftragnehmer:
+
+________________________               ________________________
+Heinrich Müller                        Dr. Sabine Hoffmann
+Berlin, 15.03.2024                     Berlin, 15.03.2024

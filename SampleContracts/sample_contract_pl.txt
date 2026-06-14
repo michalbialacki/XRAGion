@@ -1,0 +1,117 @@
+UMOWA O ŚWIADCZENIE USŁUG DORADCZYCH
+
+Numer umowy: UD-2024-0087
+Data zawarcia: 20 marca 2024 r.
+
+POMIĘDZY
+
+Zamawiającym:
+Imię i nazwisko:  Tomasz Wiśniewski
+Data urodzenia:   03.09.1981
+NIP:              7272445312
+PESEL:            81090312458
+IBAN:             PL61109010140000071219812874
+BIC:              WBKPPLPP
+Adres:            ul. Marszałkowska 84/92, 00-514 Warszawa, Polska
+
+A
+
+Wykonawcą:
+Nazwa firmy:      LexCore Partners Sp. z o.o.
+NIP:              5252734891
+REGON:            362789451
+IBAN:             PL27114020040000300201355387
+BIC:              BREXPLPWMBK
+Adres:            ul. Złota 59, 00-120 Warszawa, Polska
+Reprezentowana przez: Marta Kowalczyk, Prezes Zarządu
+
+---
+
+§ 1 – PRZEDMIOT UMOWY
+
+LexCore Partners Sp. z o.o. zobowiązuje się do świadczenia na rzecz Tomasza Wiśniewskiego usług
+doradczych z zakresu prawa korporacyjnego, fuzji i przejęć oraz analizy ryzyka prawno-finansowego.
+
+W ramach umowy Wykonawca zobowiązuje się w szczególności do:
+1. Przeprowadzenia badania due diligence spółek wskazanych przez Zamawiającego
+2. Sporządzania raportów prawno-finansowych w terminie 10 dni roboczych
+3. Doradztwa w zakresie strukturyzacji transakcji kapitałowych
+4. Reprezentowania interesów Zamawiającego w negocjacjach z kontrahentami
+
+§ 2 – WYNAGRODZENIE
+
+Strony ustalają wynagrodzenie w wysokości 22.000,00 PLN (słownie: dwadzieścia dwa tysiące złotych)
+netto miesięcznie, powiększone o podatek VAT w wysokości 23%.
+
+Płatność następuje przelewem na rachunek bankowy Wykonawcy:
+IBAN: PL27114020040000300201355387, BIC: BREXPLPWMBK
+w terminie 14 dni od daty wystawienia faktury.
+
+Zamawiający dokonuje płatności z rachunku: IBAN PL61109010140000071219812874
+(Tomasz Wiśniewski, NIP 7272445312).
+
+§ 3 – POUFNOŚĆ I NDA
+
+Strony zobowiązują się do zachowania w tajemnicy wszelkich informacji pozyskanych w związku
+z wykonywaniem niniejszej umowy, w tym w szczególności:
+
+- Danych osobowych przetwarzanych zgodnie z RODO
+- Informacji o planowanych transakcjach i strategii biznesowej
+- Wyników badań due diligence i raportów analitycznych
+- Danych finansowych kontrahentów i partnerów Zamawiającego
+
+Obowiązek zachowania poufności trwa przez okres 5 lat od rozwiązania umowy.
+
+§ 4 – CZAS TRWANIA UMOWY
+
+Umowa zostaje zawarta na czas określony od dnia 01 kwietnia 2024 r. do dnia 31 marca 2025 r.
+Po upływie tego okresu umowa może zostać przedłużona na mocy aneksu podpisanego przez obie strony.
+
+Wypowiedzenie umowy możliwe jest z zachowaniem 2-miesięcznego okresu wypowiedzenia.
+Rozwiązanie bez wypowiedzenia dopuszczalne jest w przypadku rażącego naruszenia postanowień umowy.
+
+§ 5 – ANALIZA RYZYK
+
+W toku wstępnej analizy spółki przejmowanej „Bałtyk Trade S.A." zidentyfikowano następujące ryzyka:
+
+1. RYZYKO REGULACYJNE (WYSOKIE)
+   Spółka jest objęta postępowaniem wyjaśniającym UOKiK w zakresie praktyk monopolistycznych.
+   Szacowana wysokość potencjalnej kary administracyjnej: do 3.800.000 PLN.
+
+2. RYZYKO FINANSOWE (ŚREDNIE)
+   Wskaźnik zadłużenia netto do EBITDA wynosi 4,7x, co przekracza typowy próg akceptowalności (3,5x).
+   Spółka wykazała stratę netto w wysokości 1.240.000 PLN za rok 2023.
+
+3. RYZYKO KADROWE (ŚREDNIE)
+   Trzech z pięciu członków zarządu posiada kontrakty wygasające w Q3 2024.
+   Brak planów sukcesji na kluczowych stanowiskach operacyjnych.
+
+4. RYZYKO KONTRAKTOWE (NISKIE)
+   Dwie umowy długoterminowe zawierają klauzule change-of-control, które mogą
+   skutkować wcześniejszym rozwiązaniem w przypadku zmiany właściciela.
+
+§ 6 – OCHRONA DANYCH OSOBOWYCH (RODO)
+
+Dane osobowe Zamawiającego (Tomasz Wiśniewski, ur. 03.09.1981, NIP: 7272445312, PESEL: 81090312458)
+przetwarzane są przez Wykonawcę na podstawie art. 6 ust. 1 lit. b RODO – w celu wykonania umowy.
+
+Dane nie są przekazywane poza Europejski Obszar Gospodarczy. Zamawiającemu przysługuje prawo
+dostępu do danych, ich sprostowania, usunięcia oraz wniesienia skargi do Prezesa UODO.
+
+§ 7 – PRAWO WŁAŚCIWE I JURYSDYKCJA
+
+W sprawach nieuregulowanych niniejszą umową zastosowanie mają przepisy Kodeksu Cywilnego
+oraz ustawy o świadczeniu usług drogą elektroniczną.
+
+Sądem właściwym dla rozstrzygania sporów wynikających z niniejszej umowy jest sąd właściwy
+dla siedziby Wykonawcy, tj. Sąd Okręgowy w Warszawie.
+
+---
+
+PODPISY
+
+Zamawiający:                           Wykonawca:
+
+________________________               ________________________
+Tomasz Wiśniewski                      Marta Kowalczyk
+Warszawa, 20.03.2024                   Warszawa, 20.03.2024
